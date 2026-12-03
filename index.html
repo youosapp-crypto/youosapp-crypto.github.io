@@ -61,6 +61,8 @@
   /* De som redan blivit inbjudna: en tydlig men lugn väg in, precis under knappen. */
   .invited { margin:22px 0 0; font-size:14px; }
   .invited a { color:var(--text); text-decoration:none; border-bottom:1px solid var(--auraStrong); padding-bottom:2px; }
+  .haveAccount { margin-top:14px; font-size:14px; color:var(--soft); }
+  .haveAccount .linkBtn { text-decoration:none; }
   .linkBtn { background:none; border:0; padding:0 0 2px; font:inherit; font-size:14px; color:var(--text); border-bottom:1px solid var(--auraStrong); cursor:pointer; }
   .codeForm { margin-top:16px; }
   .field.code { text-align:center; letter-spacing:.2em; text-transform:uppercase; margin-bottom:10px; }
@@ -115,6 +117,8 @@
     <!-- Har hon fått en kod av någon: kolla den, och visa sedan hur man laddar ner appen. -->
     <div class="invited">
       <button type="button" class="linkBtn" id="codeToggle" data-t="hasCode">Har du fått en kod?</button>
+      <!-- Har hon redan ett konto: rakt till inloggningen i webbappen. -->
+      <p class="haveAccount"><span data-t="haveAccount">Har du redan ett konto?</span> <a class="linkBtn" href="https://youosapp.expo.app/login" data-t="signIn">Logga in</a></p>
       <form id="codeForm" class="codeForm" novalidate hidden>
         <input class="field code" id="code" placeholder="Din kod" data-tp="code" autocapitalize="characters" autocomplete="off" autocorrect="off" spellcheck="false" maxlength="20">
         <button class="btn" id="codeGo" type="submit" data-t="checkCode">Kolla koden</button>
@@ -161,7 +165,7 @@
     sv: {
       h1: 'Ditt liv, vackert <span class="nb">organiserat.</span><em>Bli en av de första.</em>',
       count: 'står redan på väntelistan', name: 'Namn', email: 'Mail', go: 'Jag vill vara med', wait: 'Ett ögonblick …',
-      rounds: 'Platserna släpps i omgångar.', hasCode: 'Har du fått en kod?', code: 'Din kod', checkCode: 'Kolla koden',
+      rounds: 'Platserna släpps i omgångar.', hasCode: 'Har du fått en kod?', haveAccount: 'Har du redan ett konto?', signIn: 'Logga in', code: 'Din kod', checkCode: 'Kolla koden',
       codeOk: 'Koden fungerar 🤍', step1: 'Ladda ner appen TestFlight från App Store.', step2: 'Tryck på knappen nedan och installera YOU OS.',
       step3a: 'Skriv in din kod', step3b: 'när appen öppnas.', download: 'Ladda ner YOU OS', iphone: 'Bara för iPhone just nu.',
       yourPlace: 'DIN PLATS', hearBack: 'Vi hör av oss när det är din tur.', ahead: (n) => n + ' före dig. Vi hör av oss när det är din tur.',
@@ -174,7 +178,7 @@
     en: {
       h1: 'Your life, beautifully <span class="nb">organized.</span><em>Be one of the first.</em>',
       count: 'already on the waitlist', name: 'Name', email: 'Email', go: 'I want in', wait: 'One moment …',
-      rounds: 'Spots open in small rounds.', hasCode: 'Got an invite code?', code: 'Your code', checkCode: 'Check code',
+      rounds: 'Spots open in small rounds.', hasCode: 'Got an invite code?', haveAccount: 'Already have an account?', signIn: 'Sign in', code: 'Your code', checkCode: 'Check code',
       codeOk: 'Your code works 🤍', step1: 'Download TestFlight from the App Store.', step2: 'Tap the button below and install YOU OS.',
       step3a: 'Enter your code', step3b: 'when the app opens.', download: 'Download YOU OS', iphone: 'iPhone only for now.',
       yourPlace: 'YOUR SPOT', hearBack: "We'll be in touch when it's your turn.", ahead: (n) => n + " ahead of you. We'll be in touch when it's your turn.",
