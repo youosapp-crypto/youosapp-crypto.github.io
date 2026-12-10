@@ -111,6 +111,16 @@
   $('codeShow').textContent = code;
   const showUsed = () => { $('ok').hidden = true; $('used').hidden = false; };
 
+  // Från 25 dec 09:00 (svensk tid) finns YOU OS i App Store: knappen går dit i stället för till TestFlight.
+  if (Date.now() >= Date.parse('2026-12-25T08:00:00Z')) {
+    $('get').href = 'https://apps.apple.com/se/app/you-os/id6825290905';
+    const fine = $('get').nextElementSibling;
+    if (fine) fine.textContent = 'Skriv in koden när du öppnar appen.';
+    document.querySelectorAll('.notes p b').forEach((b) => {
+      if (b.textContent.startsWith('Bara för inbjudna')) b.nextSibling.textContent = ' Du har fått en av platserna.';
+    });
+  }
+
   // Vem som bjöd in, och om det finns platser kvar.
   if (!code) showUsed();
   else fetch(API + 'invite_info', { method: 'POST', headers: H, body: JSON.stringify({ p_code: code }) })

@@ -189,6 +189,14 @@
       desc: 'Your life, beautifully organized in one place.', other: 'Svenska', otherLang: 'sv'
     }
   };
+  // Från 25 dec 09:00 (svensk tid) finns YOU OS i App Store: knapparna går dit i stället för till TestFlight.
+  const APP_STORE = 'https://apps.apple.com/se/app/you-os/id6825290905';
+  const LIVE = Date.now() >= Date.parse('2026-12-25T08:00:00Z');
+  if (LIVE) {
+    Object.assign(T.sv, { step1: 'Hämta YOU OS i App Store.', step2: 'Öppna appen.', iphone: 'För iPhone.' });
+    Object.assign(T.en, { step1: 'Get YOU OS on the App Store.', step2: 'Open the app.', iphone: 'For iPhone.' });
+    document.querySelectorAll('a[href*="testflight.apple.com"]').forEach((a) => (a.href = APP_STORE));
+  }
   function pickLang() {
     const q = new URLSearchParams(location.search).get('lang');
     if (q === 'sv' || q === 'en') return q;
