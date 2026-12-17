@@ -56,7 +56,7 @@
 <p><strong>Bilder och filer.</strong> Det du bifogar i chatten skickas till Anthropic för att Hedda ska kunna svara på just det meddelandet.</p>
 <p>Cykeldata, graviditet och preventivmedel skickas aldrig, varken från appen eller från Apple Hälsa. Anthropic använder enligt sina villkor inte den här datan för att träna sina AI-modeller. Du kan stänga av smartare Hedda under Inställningar → Din data, och att Hedda använder hälsodata under Inställningar → Apple Hälsa.</p>
 <h2>Garderoben</h2>
-<p>När du klipper ut ett plagg ur bakgrunden skickas bilden via vår server till tjänsten Photoroom, som tar bort bakgrunden och skickar tillbaka bilden. Det görs bara när du själv trycker på det och är inloggad.</p>
+<p>När du klipper ut ett plagg ur bakgrunden görs det på iPhone direkt på telefonen med Apples egen bildanalys, och bilden lämnar inte telefonen. Går det inte där (till exempel på webben) skickas bilden via vår server till tjänsten Photoroom, som tar bort bakgrunden och skickar tillbaka bilden. Det görs bara när du själv trycker på det och är inloggad.</p>
 <h2>Hälsa och cykel</h2>
 <p>Cykeldata och humör är känsliga uppgifter. De sparas bara om du har godkänt det i appen, används bara för att visa dig din egen översikt och anpassa din planering, och sparas på ditt konto bara om du är inloggad.</p>
 <p>Du kan ta tillbaka ditt godkännande när som helst under Inställningar → Din data. Då raderas all cykeldata och allt humör, både på telefonen och på ditt konto.</p>
@@ -75,6 +75,8 @@
 <p>Ditt konto och det du sparar ligger hos Supabase i Irland, inom EU.</p>
 <p>Svar från smartare Hedda skapas av Anthropic i USA. Överföringen skyddas av EU:s standardavtalsklausuler, och datan används inte för att träna AI.</p>
 <p>Vädret kommer från Open-Meteo: bara en avrundad position (cirka 1 km) skickas dit, och Open-Meteo sparar den inte. Orten för vädret, avrundad på samma sätt, sparas på ditt konto så att den följer med till dina andra enheter. Pushnotiser skickas via Expo, som bara får en anonym kod för din telefon.</p>
+<p>Mejl om ditt konto och inbjudningar skickas via Resend. Trafiken till vår server går via Cloudflare, som skyddar och skickar den vidare utan att spara innehållet. Loggar du in med Apple eller Google får vi bara din mejladress och ditt namn därifrån.</p>
+<p>Kopplar du en klocka eller ring (Ultrahuman, Garmin, Whoop, Oura eller Polar) hämtar vår server sömn, återhämtning, puls, HRV och steg från ditt konto där. Det görs bara om du själv kopplar den, och du kan koppla från när du vill under Inställningar, då slutar vi hämta.</p>
 <h2>Hur länge vi sparar</h2>
 <p>Kontot, dina uppgifter och det du sparat finns kvar så länge du har kontot. Raderar du kontot försvinner allt inom 30 dagar.</p>
 <p>Ett konto som inte använts på 2 år raderas, efter en påminnelse. Feedback sparas i 2 år. Kön på youosapp.com raderas 6 månader efter lanseringen för den som inte skapat konto.</p>
@@ -91,7 +93,7 @@
 <p>YOU OS drivs av Tilda Wettermo, som är personuppgiftsansvarig för din data.</p>
 <h2>Frågor</h2>
 <p>Mejla youosapp@gmail.com. Du har rätt att få veta vilken data vi har om dig, få den rättad och få den raderad. Om du tycker att vi hanterar din data fel kan du klaga hos Integritetsskyddsmyndigheten (IMY).</p>
-<p class="small">Senast ändrad 2026-12-10</p>
+<p class="small">Senast ändrad 2026-12-17</p>
 <hr>
 <h1 lang="en" style="margin-top:56px">How we handle your data</h1>
 <div lang="en"><p class="lead">YOU OS is built to make your everyday life feel calmer, not to collect as much about you as possible. Here's, briefly and clearly, what is stored, where, and how to remove it.</p>
@@ -123,7 +125,7 @@
 <p><strong>Images and files.</strong> What you attach in the chat is sent to Anthropic so Hedda can answer that message.</p>
 <p>Cycle data, pregnancy and contraception are never sent, neither from the app nor from Apple Health. According to its terms, Anthropic does not use this data to train its AI models. You can turn off smarter Hedda under Settings → Your data, and stop Hedda from using health data under Settings → Apple Health.</p>
 <h2>Wardrobe</h2>
-<p>When you cut a garment out of its background, the photo is sent through our server to the service Photoroom, which removes the background and sends the image back. This only happens when you tap it yourself and are signed in.</p>
+<p>When you cut a garment out of its background on iPhone, it happens on the phone with Apple’s own image analysis, and the photo never leaves the phone. Where that isn’t possible (for example on the web), the photo is sent through our server to the service Photoroom, which removes the background and sends the image back. This only happens when you tap it yourself and are signed in.</p>
 <h2>Health and cycle</h2>
 <p>Cycle data and mood are sensitive. They are only stored if you have agreed to it in the app, only used to show you your own overview and adapt your planning, and saved to your account only if you are signed in.</p>
 <p>You can withdraw your consent anytime under Settings → Your data. All cycle data and mood entries are then deleted, both on your phone and in your account.</p>
@@ -142,6 +144,8 @@
 <p>Your account and what you save is stored with Supabase in Ireland, inside the EU.</p>
 <p>Smarter Hedda's answers are created by Anthropic in the US. The transfer is protected by the EU's standard contractual clauses, and the data is not used to train AI.</p>
 <p>Weather comes from Open-Meteo: only a rounded position (about 1 km) is sent to them, and Open-Meteo does not store it. Your weather location, rounded the same way, is saved on your account so it follows you to your other devices. Push notifications are sent through Expo, which only gets an anonymous code for your phone.</p>
+<p>Emails about your account and invitations are sent through Resend. Traffic to our server goes through Cloudflare, which protects and forwards it without storing the content. If you sign in with Apple or Google, we only get your email address and name from them.</p>
+<p>If you connect a watch or ring (Ultrahuman, Garmin, Whoop, Oura or Polar), our server fetches sleep, recovery, heart rate, HRV and steps from your account there. This only happens if you connect it yourself, and you can disconnect anytime under Settings, after which we stop fetching.</p>
 <h2>How long we keep it</h2>
 <p>Your account, your details and what you've saved are kept as long as you have the account. If you delete it, everything is gone within 30 days.</p>
 <p>An account that hasn't been used for 2 years is deleted, after a reminder. Feedback is kept for 2 years. The waitlist on youosapp.com is deleted 6 months after launch for those who haven't created an account.</p>
@@ -158,6 +162,6 @@
 <p>YOU OS is run by Tilda Wettermo, who is the data controller for your data.</p>
 <h2>Questions</h2>
 <p>Email youosapp@gmail.com. You have the right to know what data we hold about you, to have it corrected and to have it deleted. If you think we handle your data wrongly, you can complain to the Swedish Authority for Privacy Protection (IMY).</p>
-<p class="small">Last updated 2026-12-10</p></div>
+<p class="small">Last updated 2026-12-17</p></div>
 <nav><a href="./">YOU OS</a></nav>
 </main></body></html>
